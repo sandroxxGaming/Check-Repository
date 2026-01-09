@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Hello World 👋</h1>
+    <p>This is my first live website.</p>
+    <button onclick="sayHello()">Click Me</button>
+
+    <script>
+        function sayHello() {
+            alert("Website is working!");
+        }
+    </script>
+
+</body>
+</html>
